@@ -10,10 +10,8 @@ bike_data_analyse/
 │   ├── data_lack_surplus.ipynb - 单车调度分析
 │   └── headle_date.ipynb - 数据处理
 │
-├── 项目报告
-│   ├── 分析报告.docx
-│   └── 分析报告.pdf 
-│
-└──  配置文件
-    └── .gitignore
+└──  项目报告
+    ├── 分析报告.docx
+    └── 分析报告.pdf 
+
 
